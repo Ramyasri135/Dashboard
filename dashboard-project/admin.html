@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="light">
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <div class="logo-small">CDU</div>
+        <h3>Admin Panel</h3>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-item active" data-section="overview">Overview</a>
+        <a class="nav-item" data-section="departments">Departments</a>
+        <a class="nav-item" data-section="users">Manage Users</a>
+        <a class="nav-item" data-section="reports">Reports</a>
+        <a class="nav-item" data-section="notifications">Notifications</a>
+        <a class="nav-item" data-section="settings">Settings</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="user-pill">
+          <div class="avatar">A</div>
+          <div>
+            <div class="name">Admin</div>
+            <div class="muted small">Superuser</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button id="toggleSidebar" class="icon-btn">☰</button>
+        <div class="search">
+          <input id="globalSearch" placeholder="Search..." />
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn">🔔</button>
+          <button class="icon-btn">⚙</button>
+          <div class="profile">
+            <span class="avatar sm">A</span>
+            <span class="muted small">Admin</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="content">
+        <h2>Administration Overview</h2>
+        <p class="muted">High-level stats and quick actions.</p>
+
+        <div class="cards">
+          <div class="stat-card gradient-1">
+            <div class="stat-title">Departments</div>
+            <div class="stat-value">18</div>
+            <div class="stat-sub">View & manage</div>
+          </div>
+          <div class="stat-card gradient-2">
+            <div class="stat-title">Staff</div>
+            <div class="stat-value">143</div>
+            <div class="stat-sub">Teaching & Non-Teaching</div>
+          </div>
+          <div class="stat-card gradient-3">
+            <div class="stat-title">Students</div>
+            <div class="stat-value">8,430</div>
+            <div class="stat-sub">All semesters</div>
+          </div>
+          <div class="stat-card gradient-4">
+            <div class="stat-title">Visitors today</div>
+            <div class="stat-value">12</div>
+            <div class="stat-sub">Security logs</div>
+          </div>
+        </div>
+
+        <div class="panel-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Recent Reports</h3>
+              <button class="btn small">Export</button>
+            </div>
+            <table class="table">
+              <thead>
+                <tr><th>#</th><th>Title</th><th>Date</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Annual Performance</td><td>2024-02-12</td><td><span class="tag green">Completed</span></td></tr>
+                <tr><td>2</td><td>Infrastructure</td><td>2023-03-01</td><td><span class="tag orange">Review</span></td></tr>
+                <tr><td>3</td><td>Admission Stats</td><td>2025-06-10</td><td><span class="tag blue">Draft</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Notifications</h3>
+              <button class="btn small">Send</button>
+            </div>
+            <ul class="list">
+              <li><strong>Maintenance</strong> scheduled on 2025-10-21</li>
+              <li><strong>Exam dates</strong> published for Nov</li>
+              <li><strong>Visitor pass</strong> policy updated</li>
+            </ul>
+          </div>
+        </div>
+
+      </section>
+
+      <footer class="footer muted small">Made with ♥ — College Dashboard </footer>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

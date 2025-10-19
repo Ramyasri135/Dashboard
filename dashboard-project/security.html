@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Security Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="light">
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-top"><div class="logo-small">CDU</div><h3>Security</h3></div>
+      <nav class="nav">
+        <a class="nav-item active">Visitor Log</a>
+        <a class="nav-item">Entry/Exit</a>
+        <a class="nav-item">Patrols</a>
+        <a class="nav-item">Incidents</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="user-pill"><div class="avatar">R</div><div><div class="name">Ramya</div><div class="muted small">Shift A</div></div></div></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><button id="toggleSidebar" class="icon-btn">☰</button><div class="search"><input placeholder="Search visitor name..." /></div></header>
+
+      <section class="content">
+        <h2>Visitor Log</h2>
+        <div class="panel">
+          <div class="panel-head"><h3>Recent Visitors</h3></div>
+          <table class="table">
+            <thead><tr><th>Name</th><th>Purpose</th><th>Time</th><th>Action</th></tr></thead>
+            <tbody>
+              <tr><td>Mr.sai</td><td>Delivery</td><td>09:20</td><td><button class="btn tiny">Details</button></td></tr>
+              <tr><td>Ms.divya</td><td>Parent</td><td>10:45</td><td><button class="btn tiny">Details</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="footer muted small">Security Staff </footer>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

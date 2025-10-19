@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="light">
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-top"><div class="logo-small">CDU</div><h3>Student</h3></div>
+      <nav class="nav">
+        <a class="nav-item active">Home</a>
+        <a class="nav-item">Timetable</a>
+        <a class="nav-item">Attendance</a>
+        <a class="nav-item">Assignments</a>
+        <a class="nav-item">Results</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="user-pill"><div class="avatar">R</div><div><div class="name">Ramya</div><div class="muted small">3rd Year</div></div></div></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><button id="toggleSidebar" class="icon-btn">☰</button><div class="search"><input placeholder="Search course / assignment..." /></div><div class="top-actions"><div class="profile"><span class="avatar sm">S</span></div></div></header>
+
+      <section class="content">
+        <h2>Welcome, Ramya</h2>
+        <p class="muted">Ready for today's classes?</p>
+
+        <div class="cards">
+          <div class="stat-card gradient-3"><div class="stat-title">Next Class</div><div class="stat-value">opearating systems - 11:00 AM</div></div>
+          <div class="stat-card gradient-2"><div class="stat-title">Attendance</div><div class="stat-value">89%</div></div>
+          <div class="stat-card gradient-5"><div class="stat-title">Pending Assignments</div><div class="stat-value">2</div></div>
+        </div>
+
+        <div class="panel-grid">
+          <div class="panel">
+            <div class="panel-head"><h3>Assignments</h3></div>
+            <ul class="list"><li>OS Project — due 2025-10-30 <button class="btn tiny">Submit</button></li></ul>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head"><h3>Notices</h3></div>
+            <ul class="list"><li>Exam schedule announced</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer muted small">Student </footer>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

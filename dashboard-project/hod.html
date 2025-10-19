@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Department Head</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="light">
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-top"><div class="logo-small">CDU</div><h3>Dept Head</h3></div>
+      <nav class="nav">
+        <a class="nav-item active">Overview</a>
+        <a class="nav-item">Staff</a>
+        <a class="nav-item">Students</a>
+        <a class="nav-item">Approvals</a>
+        <a class="nav-item">Meetings</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="user-pill"><div class="avatar">H</div><div><div class="name">Mr.Aravind</div><div class="muted small">CSE Dept</div></div></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><button id="toggleSidebar" class="icon-btn">☰</button>
+        <div class="search"><input placeholder="Search students / staff..." /></div>
+        <div class="top-actions"><button class="icon-btn">🔔</button><div class="profile"><span class="avatar sm">H</span></div></div>
+      </header>
+
+      <section class="content">
+        <h2>Department Overview</h2>
+        <div class="cards">
+          <div class="stat-card gradient-2"><div class="stat-title">Teachers</div><div class="stat-value">28</div></div>
+          <div class="stat-card gradient-3"><div class="stat-title">Students</div><div class="stat-value">510</div></div>
+          <div class="stat-card gradient-5"><div class="stat-title">Pending Leaves</div><div class="stat-value">3</div></div>
+        </div>
+
+        <div class="panel-grid">
+          <div class="panel">
+            <div class="panel-head"><h3>Pending Approvals</h3></div>
+            <ul class="list">
+              <li>Leave request — Prof. Reddy <button class="btn tiny">Approve</button></li>
+              <li>Course change — Student 1045 <button class="btn tiny">View</button></li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head"><h3>Upcoming Meetings</h3></div>
+            <ul class="list">
+              <li>Department meeting — 2025-09-21</li>
+              <li>Exam coordination — 2025-10-24</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer muted small">Dept Head </footer>
+    </main>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

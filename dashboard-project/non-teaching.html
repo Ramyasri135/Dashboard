@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Non-Teaching Staff</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="light">
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-top"><div class="logo-small">CDU</div><h3>Support Staff</h3></div>
+      <nav class="nav">
+        <a class="nav-item active">Tasks</a>
+        <a class="nav-item">Attendance</a>
+        <a class="nav-item">Reports</a>
+        <a class="nav-item">Supplies</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="user-pill"><div class="avatar">N</div><div><div class="name">Vidhya</div><div class="muted small">Maintenance</div></div></div></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><button id="toggleSidebar" class="icon-btn">☰</button><div class="search"><input placeholder="Search tasks..." /></div></header>
+
+      <section class="content">
+        <h2>Assigned Duties</h2>
+        <div class="panel-grid">
+          <div class="panel">
+            <div class="panel-head"><h3>Today's Tasks</h3></div>
+            <ul class="list">
+              <li>Clean lab 4 — 9:00 AM <button class="btn tiny">Done</button></li>
+              <li>Fix projector — Room 103 <button class="btn tiny">Report</button></li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head"><h3>Requests</h3></div>
+            <ul class="list"><li>New cleaning supplies requested</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer muted small"> Non-Teaching Staff </footer>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
